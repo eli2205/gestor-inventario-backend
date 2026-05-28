@@ -1,0 +1,11 @@
+{
+    "name": "gestor-inventario-backend",
+  "version": "1.0.0",
+  "description": "Servicio Web de Autenticación para el Gestor de Inventario",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Gloria Serna",
+  "license": "ISC"
+}
